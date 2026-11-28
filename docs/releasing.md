@@ -7,14 +7,18 @@
 1. Set the GitHub Actions secret `CARGO_REGISTRY_TOKEN` to a crates.io API token
    with permission to publish `twokey`. Store it as a repository secret or in
    the `crates-io` environment used by the publishing job.
-2. Make sure `version` in `Cargo.toml` matches the tag you'll push, and that
-   `Cargo.lock` is committed.
-3. Push the tag (`git tag v0.2.0 && git push origin v0.2.0`). The release
-   workflow tests and builds every target, vendors the source and proves it
-   builds offline, writes `SHA256SUMS`, attests provenance, and creates the
-   GitHub release, then runs `cargo publish --locked` using the token. This also
-   supports the first publication; no manual publish or Trusted Publishing
-   configuration is required. A missing token fails the job with a clear error.
+2. Raise `version` in `Cargo.toml` with `scripts/bump.sh patch` (or `minor`,
+   `major`, or an exact version), which updates `Cargo.lock` too, then commit and
+   push to `main`. `Cargo.toml`'s version is the one source of truth: once CI
+   passes on a push whose version no `vX.Y.Z` tag has yet, the auto-release
+   workflow tags that commit and runs the release workflow. A push whose version
+   is already tagged releases nothing, and a version behind the newest tag fails
+   the workflow.
+3. The release workflow tests and builds every target, vendors the source and
+   proves it builds offline, writes `SHA256SUMS`, attests provenance, and creates
+   the GitHub release, then runs `cargo publish --locked` using the token. A
+   missing token fails the job with a clear error. Pushing a matching tag yourself
+   runs it too.
 
 ## Distribution and verification
 
