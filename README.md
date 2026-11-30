@@ -1,16 +1,22 @@
+<div align="center">
+
 # twokey
 
-**Let AI write code. Decide what it cannot change.**
-
 [![CI](https://github.com/Azazel-Labs/twokey/actions/workflows/ci.yml/badge.svg)](https://github.com/Azazel-Labs/twokey/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/Azazel-Labs/twokey)](https://github.com/Azazel-Labs/twokey/releases)
+[![Release](https://img.shields.io/github/v/release/Azazel-Labs/twokey)](https://github.com/Azazel-Labs/twokey/releases/latest)
 [![crates.io](https://img.shields.io/crates/v/twokey.svg)](https://crates.io/crates/twokey)
-[![License: MIT-0](https://img.shields.io/badge/license-MIT--0-blue.svg)](LICENSE)
-[![Rust: 1.90+](https://img.shields.io/badge/rust-1.90%2B-orange.svg)](Cargo.toml)
-[![Edition: 2024](https://img.shields.io/badge/edition-2024-orange.svg)](Cargo.toml)
-[![Platforms](https://img.shields.io/badge/platforms-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey.svg)](#installation)
+[![Rust 1.90+](https://img.shields.io/badge/rust-1.90%2B-orange?logo=rust)](https://www.rust-lang.org)
+[![License: MIT-0](https://img.shields.io/badge/license-MIT--0-blue)](LICENSE)
+[![Discord](https://img.shields.io/badge/discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/zf9ncS4EW)
+[![Platforms](https://img.shields.io/badge/platforms-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey)](#installation)
 
-English · [Español](docs/i18n/README.es.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [日本語](docs/i18n/README.ja.md) · [简体中文](docs/i18n/README.zh-CN.md)
+<!-- languages:start -->
+English&nbsp;· [Español](docs/i18n/README.es.md)&nbsp;· [Français](docs/i18n/README.fr.md)&nbsp;· [Deutsch](docs/i18n/README.de.md)&nbsp;· [日本語](docs/i18n/README.ja.md)&nbsp;· [简体中文](docs/i18n/README.zh-CN.md)
+<!-- languages:end -->
+
+</div>
+
+<h3 align="center">Let AI write code. Decide what it cannot change.</h3>
 
 [Use cases](#what-would-you-protect) · [Quick start](#quick-start) · [Installation](#installation) · [Configuration](docs/configuration.md) · [GitHub Actions](docs/github-actions.md) · [Security model](docs/security.md) · [Contributing](#contributing)
 

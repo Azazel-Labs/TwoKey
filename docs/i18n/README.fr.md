@@ -1,8 +1,20 @@
+<div align="center">
+
 # twokey
 
-**Laissez l’IA écrire du code. Décidez de ce qu’elle ne peut pas modifier.**
+[![CI](https://github.com/Azazel-Labs/twokey/actions/workflows/ci.yml/badge.svg)](https://github.com/Azazel-Labs/twokey/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Azazel-Labs/twokey)](https://github.com/Azazel-Labs/twokey/releases/latest)
+[![crates.io](https://img.shields.io/crates/v/twokey.svg)](https://crates.io/crates/twokey)
+[![Rust 1.90+](https://img.shields.io/badge/rust-1.90%2B-orange?logo=rust)](https://www.rust-lang.org)
+[![License: MIT-0](https://img.shields.io/badge/license-MIT--0-blue)](../../LICENSE)
+[![Discord](https://img.shields.io/badge/discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/zf9ncS4EW)
+[![Platforms](https://img.shields.io/badge/platforms-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey)](../../README.md#installation)
 
-[English](../../README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+[English](../../README.md)&nbsp;· [Español](README.es.md)&nbsp;· [Français](README.fr.md)&nbsp;· [Deutsch](README.de.md)&nbsp;· [日本語](README.ja.md)&nbsp;· [简体中文](README.zh-CN.md)
+
+</div>
+
+<h3 align="center">Laissez l’IA écrire du code. Décidez de ce qu’elle ne peut pas modifier.</h3>
 
 Un agent corrige un bug en affaiblissant le test. Une refactorisation touche la validation des jetons. Un nettoyage modifie une migration déjà exécutée en production.
 
